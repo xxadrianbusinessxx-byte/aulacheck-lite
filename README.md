@@ -5,7 +5,8 @@ Versión ligera y funcional, construida dirigiendo a la IA con ingeniería de pr
 
 **App en línea:** https://xxadrianbusinessxx-byte.github.io/aulacheck-lite/
 **Bitácora de prompts:** [docs/BITACORA-PROMPTS.md](docs/BITACORA-PROMPTS.md) ·
-**Arquitectura:** [docs/ARQUITECTURA.md](docs/ARQUITECTURA.md)
+**Arquitectura:** [docs/ARQUITECTURA.md](docs/ARQUITECTURA.md) ·
+**Presentación (10 hojas):** [docs/presentacion/](docs/presentacion/AulaCheck_Presentacion_10_Hojas_Cyberpunk.pptx)
 
 ![Sesión sin conexión con registros pendientes](docs/capturas/sesion-offline.jpg)
 
