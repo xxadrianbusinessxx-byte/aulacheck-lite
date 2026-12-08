@@ -4,7 +4,7 @@ Pase de lista escolar con QR que **sigue funcionando aunque se caiga el internet
 Versión ligera y funcional, construida dirigiendo a la IA con ingeniería de prompts.
 
 **App en línea:** https://xxadrianbusinessxx-byte.github.io/aulacheck-lite/
-**Bitácora de prompts:** [docs/BITACORA-PROMPTS.md](docs/BITACORA-PROMPTS.md) ·
+**Bitácora de prompts:** [docs/BITACORA-PROMPTS.md](docs/BITACORA-PROMPTS.md) ([Word con portada](docs/Bitacora_AulaCheck_Lite.docx)) ·
 **Arquitectura:** [docs/ARQUITECTURA.md](docs/ARQUITECTURA.md) ·
 **Presentación (10 hojas):** [docs/presentacion/](docs/presentacion/AulaCheck_Presentacion_10_Hojas_Cyberpunk.pptx)
 
